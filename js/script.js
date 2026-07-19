@@ -25,8 +25,11 @@ if (hamburgerMenu) {
     });
 }
 
-// Form submission handling
-document.querySelector('.contact-form')?.addEventListener('submit', function(e) {
+// Form submission handling - via Formspree
+const contactForm = document.querySelector('.contact-form');
+const submitBtn = contactForm?.querySelector('.submit-btn');
+
+contactForm?.addEventListener('submit', async function(e) {
     e.preventDefault();
     
     // Get form values
@@ -41,14 +44,40 @@ document.querySelector('.contact-form')?.addEventListener('submit', function(e) 
         return;
     }
     
-    // In a real implementation, you would send the data to a server here
-    console.log('Form submitted:', { name, email, message });
+    // Disable button to prevent double submit
+    if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+    }
     
-    // Show success message
-    alert('Thank you for your message! We will get back to you soon.');
-    
-    // Reset form
-    this.reset();
+    try {
+        const response = await fetch(this.getAttribute('action'), {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+                name: name,
+                email: email,
+                message: message
+            })
+        });
+        
+        if (response.ok) {
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        } else {
+            alert('Failed to send message. Please try again later.');
+        }
+    } catch (error) {
+        alert('Failed to send message. Please check your internet connection and try again.');
+    } finally {
+        if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send Message';
+        }
+    }
 });
 
 // Add scroll effect to header
