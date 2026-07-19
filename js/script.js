@@ -25,7 +25,7 @@ if (hamburgerMenu) {
     });
 }
 
-// Form submission handling - via Formspree
+// Form submission handling - via own backend API
 const contactForm = document.querySelector('.contact-form');
 const submitBtn = contactForm?.querySelector('.submit-btn');
 
@@ -51,7 +51,7 @@ contactForm?.addEventListener('submit', async function(e) {
     }
     
     try {
-        const response = await fetch(this.getAttribute('action'), {
+        const response = await fetch('/api/contact', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -64,7 +64,9 @@ contactForm?.addEventListener('submit', async function(e) {
             })
         });
         
-        if (response.ok) {
+        const result = await response.json();
+        
+        if (result.ok) {
             alert('Thank you for your message! We will get back to you soon.');
             this.reset();
         } else {
