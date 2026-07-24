@@ -109,7 +109,10 @@ body {
 }
 
 .cta-button {
-    display: inline-block;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     background-color: #212121;
     color: white;
     padding: 12px 30px;
@@ -122,6 +125,43 @@ body {
 
 .cta-button:hover {
     background-color: #141414;
+}
+
+.order-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cta-button span {
+    margin-top: 2px;
+    font-size: 0.75rem;
+    font-weight: 400;
+    opacity: 0.72;
+}
+
+.cta-button--china {
+    background-color: #ff5000;
+}
+
+.cta-button--china:hover {
+    background-color: #e64800;
+}
+
+.cta-button--international {
+    background-color: transparent;
+    color: #212121;
+    border: 1px solid #212121;
+}
+
+.cta-button--international:hover {
+    background-color: #212121;
+    color: white;
+}
+
+.cta-button:focus-visible {
+    outline: 3px solid rgba(255, 80, 0, 0.35);
+    outline-offset: 3px;
 }
 
 .hero-image img {
@@ -351,6 +391,10 @@ body {
         align-items: center;
     }
 
+    .order-actions {
+        justify-content: center;
+    }
+
     .hero-title {
         font-size: 2.5rem;
     }
@@ -385,6 +429,11 @@ body {
 
     .hero-title {
         font-size: 2rem;
+    }
+
+    .order-actions,
+    .cta-button {
+        width: 100%;
     }
 
     .portfolio-grid {
