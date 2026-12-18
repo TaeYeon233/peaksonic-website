@@ -1,158 +1,154 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Peak Sonic Studio - Professional Music Production</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-zh="顶峰声波音乐工作室 | Peak Sonic Studio 家庭式录音室">Peak Sonic Studio | Home Recording Studio</title>
+    <meta name="description" content="Peak Sonic is a home recording studio for independent artists, personal covers and team singalongs. Explore vocal recording and mixing sessions." data-zh-content="顶峰声波音乐工作室，为独立歌手、爱唱歌的你和想一起合唱的团队提供人声录制与混音。">
+    <link rel="icon" href="favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <div class="logo">
-                <img src="images/logo.jpg" alt="Peak Sonic Studio Logo" style="height: 100px; width: 100px;"/>
-            </div>
-            <nav class="nav">
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <symbol id="mic" viewBox="0 0 24 24">
+            <rect x="8" y="2" width="8" height="13" rx="4"/>
+            <path d="M5 10v1a7 7 0 0 0 14 0v-1m-7 8v4m-4 0h8"/>
+        </symbol>
+        <symbol id="mark" viewBox="0 0 50 42">
+            <path stroke-width="3.5" d="M2 19v4m5-9v14m5-21v28m5-24v20m5-29v38m5-25v12m5-20v28m5-25v22m5-18v14m5-9v4"/>
+        </symbol>
+    </svg>
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="#home">
+                <svg aria-hidden="true"><use href="#mark"/></svg>
+                <span>PEAK SONIC<small lang="zh-CN">顶峰声波音乐工作室</small></span>
+            </a>
+            <nav id="navigation" aria-label="Main navigation" data-zh-label="主导航">
+                <a href="#home" data-zh="首页" aria-current="location">Home</a>
+                <a href="#sessions" data-zh="录音项目">Sessions</a>
+                <a href="#about" data-zh="关于工作室">The studio</a>
+                <a href="#process" data-zh="录音流程">How it works</a>
             </nav>
-            <div class="hamburger-menu">
-                <span></span>
-                <span></span>
-                <span></span>
+            <div class="actions">
+                <button id="language" aria-label="切换到中文">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+                    <span>中文</span>
+                </button>
+                <a class="button" href="#contact" data-zh="预约咨询">Contact</a>
+                <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu" data-zh-label="菜单"><span></span><span></span></button>
             </div>
         </div>
     </header>
-
-    <!-- Hero Banner -->
-    <section id="home" class="hero-banner">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">Experience the Music</h1>
-                <p class="hero-subtitle">Peak Sonic Studio<br>Understand what you need, And the Chinese community that they believe and choose.</p>
-                <div class="order-actions" aria-label="Order options">
-                    <a href="https://itaeyeon.taobao.com" class="cta-button cta-button--china" target="_blank" rel="noopener noreferrer">
-                        中国大陆下单
-                        <span>淘宝店铺</span>
-                    </a>
-                    <a href="https://peaksonic.square.site" class="cta-button cta-button--international" target="_blank" rel="noopener noreferrer">
-                        International Order
-                        <span>Square</span>
-                    </a>
+    <main>
+        <section class="wrap hero" id="home">
+            <div class="intro">
+                <p class="eyebrow"><span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Home Recording Studio</p>
+                <h1><span data-zh="像在家一样，">Make yourself</span><br><em data-zh="自在地唱歌。">at home.</em></h1>
+                <p class="lead" data-zh="欢迎来顶峰声波，一间家庭式录音室。无论是录一首原创、翻唱喜欢的歌，还是和同事一起合唱，都可以按自己的节奏来。">Welcome to Peak Sonic, a home studio for your first cover, your next original song or a chorus with your whole team.</p>
+                <div class="links">
+                    <a class="button" href="#contact"><svg aria-hidden="true"><use href="#mic"/></svg><span data-zh="聊聊想录的歌">Let’s talk</span></a>
+                    <a class="text-link" href="#sessions" data-zh="看看录音项目">Explore sessions</a>
                 </div>
             </div>
-            <div class="hero-image">
-                <img src="images/hero-bg.jpg" alt="Studio Interior" width="600" height="400"/>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <h2>Our Services</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <h3>Music Production</h3>
-                    <p>Professional music production services with state-of-the-art equipment.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Sound Design</h3>
-                    <p>Custom sound design for films, games, and multimedia projects.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Recording</h3>
-                    <p>High-quality recording services in our acoustically treated studios.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Mixing & Mastering</h3>
-                    <p>Professional mixing and mastering to bring your music to life.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio">
-        <div class="container">
-            <h2>Popular Projects</h2>
-            <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <img src="images/project-1.jpg" alt="Album Production" width="300" height="200"/>
-                    <h3>Album Production</h3>
-                    <p>Full album production for indie band</p>
-                </div>
-                <div class="portfolio-item">
-                    <img src="images/project-2.jpg" alt="Film Score" width="300" height="200"/>
-                    <h3>Film Score</h3>
-                    <p>Original score for independent film</p>
-                </div>
-                <div class="portfolio-item">
-                    <img src="images/project-3.jpg" alt="Commercial Jingle" width="300" height="200"/>
-                    <h3>Commercial Jingle</h3>
-                    <p>Brand jingle for national campaign</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-content">
-                <h2>About Peak Sonic</h2>
-                <p>We are a professional music studio dedicated to providing high-quality production services for artists, filmmakers, and content creators. Our team of experienced engineers and producers work with cutting-edge equipment to bring your creative vision to life.</p>
-                <p>Founded with a focus on understanding the needs of the Chinese community, we bridge cultural gaps to deliver music that resonates with diverse audiences.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Contact Us</h2>
-            <div class="contact-content">
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name" placeholder="Full name">
+            <div class="gallery" role="group" aria-label="Studio gallery" data-zh-label="工作室相册">
+                <img src="images/project-1.jpg" width="1280" height="960" alt="Two vocal microphones seen through the control room window" data-zh-alt="隔着控制室的玻璃望向两支人声麦克风" fetchpriority="high">
+                <img src="images/project-3.jpg" width="1280" height="960" alt="Mixing console and music workstation" data-zh-alt="混音台和编曲工作站" aria-hidden="true">
+                <img src="images/project-2.jpg" width="1280" height="960" alt="Wooden acoustic diffusers in the live room" data-zh-alt="录音间墙上的木质扩散板" aria-hidden="true">
+                <div class="gallery-bar">
+                    <div class="caption" aria-live="polite" aria-atomic="true">
+                        <span class="counter">01 <span>/ 03</span></span>
+                        <span data-zh="人声录音间">Vocal booth</span>
+                        <span data-zh="混音工作台" hidden>Mixing desk</span>
+                        <span data-zh="合唱录音区" hidden>Live room</span>
                     </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="Email" required>
+                    <button aria-label="Previous photo" data-zh-label="上一张"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+                    <button aria-label="Next photo" data-zh-label="下一张"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+                </div>
+            </div>
+        </section>
+        <div class="wave" aria-hidden="true"><canvas></canvas></div>
+        <section id="sessions" class="wrap block">
+            <div class="heading">
+                <p class="eyebrow">Recording Sessions</p>
+                <h2 data-zh="你想录什么歌？">What would you like to record?</h2>
+            </div>
+            <div class="sessions">
+                <article>
+                    <img src="images/vocal.svg" width="156" height="118" alt="">
+                    <h3 data-zh="独立歌手录制">Independent artists</h3>
+                    <p data-zh="带上写好的旋律或伴奏，试试不同的唱法，叠几轨和声。一起回听，挑出最像你的那一版。">Bring a rough demo or a backing track. Try a few different takes, layer harmonies and listen back to find the one that feels like you.</p>
+                </article>
+                <article>
+                    <img src="images/headphones.svg" width="156" height="118" alt="">
+                    <h3 data-zh="个人翻唱与纪念">Covers &amp; keepsakes</h3>
+                    <p data-zh="把常哼的那首歌录给自己，或唱给过生日的朋友。第一次戴上耳机有点紧张？我们可以一句一句来。">Sing a favorite just for fun or surprise someone with a birthday song. If it’s your first time at the mic, we can take it one line at a time.</p>
+                </article>
+                <article>
+                    <img src="images/chorus.svg" width="156" height="118" alt="">
+                    <h3 data-zh="单位与公司团建合唱">Team singalongs</h3>
+                    <p data-zh="团建或年会，选一首大家都会唱的歌。主歌分组轮唱，副歌一起开口，让每位同事的声音都留在歌里。">Pick a song for a team day or year-end gathering. Share out the verses, record in small groups and bring everyone together for the chorus.</p>
+                </article>
+            </div>
+        </section>
+        <section class="studio" id="about">
+            <div class="wrap block split">
+                <img src="images/project-3.jpg" width="1280" height="960" alt="The mixing desk and headphones at Peak Sonic" data-zh-alt="顶峰声波的混音台和监听耳机">
+                <div>
+                    <p class="eyebrow">Peak Sonic Studio</p>
+                    <h2 data-zh="从你最熟的那一句开始">Take it one verse at a time.</h2>
+                    <p data-zh="在顶峰声波，我们习惯先一起听歌。可以是手机里随手录下的一段旋律，也可以是你每次听到都会跟着唱的副歌。">Here at Peak Sonic we start by listening. Show us the part you love, whether it’s a voice memo of a new melody or the chorus you always sing along to.</p>
+                    <p data-zh="调好耳机里的人声和伴奏，试唱几句，再一起回听。副歌前的那口气要不要留，高音想不想再试一次，都听你的。">We’ll get the headphones comfortable, try a few lines and listen back together. We can keep the little breath before the chorus or give that high note another go. You decide.</p>
+                </div>
+            </div>
+        </section>
+        <section id="process" class="wrap block split">
+            <div>
+                <p class="eyebrow">How it works</p>
+                <h2 data-zh="第一次来录歌">Your first session</h2>
+                <p data-zh="从准备伴奏到拿到成品，提前了解每一步。">Open a question to see how to prepare, what happens at the mic and how we finish your track.</p>
+            </div>
+            <div class="questions">
+                <details open>
+                    <summary data-zh="录音前，需要准备什么？">What should I bring?</summary>
+                    <p data-zh="先告诉我们歌名、人数和想来的时间。有歌词和伴奏可以一起带来，还没找到伴奏或拿不准调高，也可以先聊聊。">Send the song title, number of singers and preferred dates. Bring your lyrics and backing track if you have one. If you’re unsure about the key or the track, mention it when you get in touch.</p>
+                </details>
+                <details>
+                    <summary data-zh="一定要从头唱到尾吗？">Do I have to sing it all in one take?</summary>
+                    <p data-zh="可以先试唱一小段，再按主歌、副歌分段录，哪句不满意就单独补。多人合唱会先分好段落，再轮流录制。">Try a short section first. We can record verse by verse and revisit tricky lines. For groups we’ll plan who sings each part before recording.</p>
+                </details>
+                <details>
+                    <summary data-zh="录完后，怎么拿到歌曲？">What happens after recording?</summary>
+                    <p data-zh="一起选好喜欢的片段后，我们会整理人声，与伴奏混音。如果要赶上年会或生日，预约时请告诉我们日期，提前约好交付时间和文件格式。">We’ll choose the takes with you and mix the voices with the backing track. Let us know if you have an event or gift date so we can agree on delivery and file format in advance.</p>
+                </details>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="wrap block split">
+                <div>
+                    <p class="eyebrow">Get in touch</p>
+                    <h2 data-zh="聊聊你想录的歌">What’s your song?</h2>
+                    <p data-zh="还没定好歌也没关系。留个邮箱，简单说说你的想法，我们会通过邮件和你确认时间与费用。">Tell us your idea, even if you haven’t settled on a song. We’ll reply by email to discuss timing and price.</p>
+                    <div class="shops">
+                        <a class="text-link" href="https://itaeyeon.taobao.com" target="_blank" rel="noopener noreferrer" data-zh="中国大陆下单 · 淘宝">Mainland China · Taobao</a>
+                        <a class="text-link" href="https://peaksonic.square.site" target="_blank" rel="noopener noreferrer" data-zh="海外下单 · Square">International · Square</a>
                     </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" placeholder="Message"></textarea>
-                    </div>
-                    <!-- Honeypot field to prevent spam -->
-                    <input type="text" name="_gotcha" style="display:none">
-                    <button type="submit" class="submit-btn">Send Message</button>
+                </div>
+                <form id="contactForm" action="/api/contact" method="post">
+                    <label><span data-zh="称呼（选填）">Name (optional)</span><input name="name" autocomplete="name"></label>
+                    <label><span data-zh="邮箱">Email</span><input name="email" type="email" autocomplete="email" required></label>
+                    <label class="message"><span data-zh="录音想法">Your recording ideas</span><textarea name="message" rows="4" placeholder="Song, number of singers, preferred dates…" data-zh-placeholder="想录的歌、几个人唱、希望的时间…" required></textarea></label>
+                    <button class="button" type="submit" data-zh="发送留言">Send message</button>
+                    <p role="status"></p>
                 </form>
             </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>顶峰声波工作室© 2026</p>
-            <div class="footer-links">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-            </div>
-        </div>
+        </section>
+    </main>
+    <footer class="wrap">
+        <span>© 2026 Peak Sonic Studio · <span lang="zh-CN">顶峰声波音乐工作室</span></span>
+        <a href="#home" data-zh="回到顶部">Back to top</a>
     </footer>
-
-    <script src="js/script.js"></script>
 </body>
 </html>
